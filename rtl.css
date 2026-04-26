@@ -1,0 +1,8 @@
+.pb-3 ,.break-words,.grid-rows-\[auto_auto\] {
+   
+    direction: rtl;
+}
+code,.code-block__code,.font-small {
+   
+    direction: ltr;
+}
